@@ -2,7 +2,7 @@ name: Build House iOS IPA
 
 on:
   push:
-    branches: [house-build-080]
+    branches: [house-build-0915]
   workflow_dispatch:
 
 permissions:
@@ -56,6 +56,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create house-v0.8.0 src-tauri/target/ios/account-manager-ios-unsigned.ipa \
-            --title "House v0.8.0 (fingerprint build)" \
-            --notes "Unsigned IPA based on upstream v0.8.0 with House fingerprint mod. Install with SideStore over the existing app (same bundle ID com.ldjx.accountmanager)."
+          gh release create house-v0.9.15 src-tauri/target/ios/account-manager-ios-unsigned.ipa \
+            --title "House v0.9.15 (fingerprint build)" \
+            --notes "Unsigned IPA based on upstream v0.9.15 with House fingerprint mod. Install with SideStore over the existing app (same bundle ID com.ldjx.accountmanager)."
